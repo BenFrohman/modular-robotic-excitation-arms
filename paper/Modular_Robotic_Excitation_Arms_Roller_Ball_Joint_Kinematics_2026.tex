@@ -1,0 +1,165 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{enumitem}
+
+\hypersetup{
+    colorlinks=true,
+    linkcolor=blue!60!black,
+    citecolor=blue!60!black,
+    urlcolor=blue!60!black,
+    pdftitle={Modular Rotating Ball-Joint Robotic Excitation Arms Driving Rolling Excitation Disks: Kinematic Architecture and Mechanical Design Study for Distributed Mechanical Excitation},
+    pdfauthor={Benjamin Stanley Frohman}
+}
+
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{\textbf{Modular Rotating Ball-Joint Robotic Excitation Arms Driving Rolling Excitation Disks:\\[4pt]
+\large Kinematic Architecture, Roller-Ball Joint Gear Coupling, and Mechanical Design Study for Distributed Mechanical Excitation}}
+
+\author{\textbf{Benjamin Stanley Frohman}\\[3pt]
+\small ORCID: \href{https://orcid.org/0009-0006-7068-3718}{\texttt{0009-0006-7068-3718}} $\cdot$ \href{mailto:frohmanbenjamin@gmail.com}{\texttt{frohmanbenjamin@gmail.com}}\\[4pt]
+\small Private Repository: \href{https://github.com/BenFrohman/modular-robotic-excitation-arms}{\texttt{https://github.com/BenFrohman/modular-robotic-excitation-arms}}\\
+\small Zenodo DOI (Restricted Access): \href{https://doi.org/10.5281/zenodo.23631672}{\texttt{10.5281/zenodo.23631672}}}
+
+\date{\small \textbf{Verified Origin Provenance Timeline (\texttt{America/Chicago}, CDT / UTC-5):}\\
+First Recorded Git Provenance Commit: Saturday, August 22, 2026 at 12:49:03 PM CDT (\texttt{2026-08-22T12:49:03-05:00})\\
+(\texttt{BenFrohman/symplectohydronamics} commit \texttt{8f7db79b5786f3a59a0696a48a675f8a1fe410ca})\\
+Defensive Prior-Art Release v1.0.0: October 24, 2026 (CDT)}
+
+\begin{document}
+\sloppy
+\maketitle
+
+\begin{abstract}
+We present the kinematic and mechanical design specification for \textbf{Modular Rotating Ball-Joint Robotic Excitation Arms Driving Rolling Excitation Disks}, a modular mechatronic architecture engineered by Benjamin Stanley Frohman for distributed mechanical and vibro-hydrodynamic surface excitation. First committed to the author's cryptographic Git provenance ledger on \textbf{Saturday, August 22, 2026 at 12:49:03 PM CDT (UTC-5)} in repository \texttt{BenFrohman/symplectohydronamics} (commit \texttt{8f7db79b5786f3a59a0696a48a675f8a1fe410ca}) as \emph{``Modular rotating ball-joint arms driving rolling excitation disks --- a kinematic architecture for distributed mechanical excitation''}, this architecture replaces rigid serial-link actuators that suffer from joint-torque concentration and high sliding friction with serially composable \textbf{rotating spherical roller-ball joints} coupled through concentric geared transmission rings to terminal \textbf{rolling excitation disks}.
+
+This technical note establishes formal defensive prior art via DataCite Zenodo DOI \href{https://doi.org/10.5281/zenodo.23631672}{\texttt{10.5281/zenodo.23631672}} (\texttt{access.files = "restricted"}) and private repository \texttt{BenFrohman/modular-robotic-excitation-arms}, preserving full patent, trade-secret, and commercial licensing rights while documenting the core kinematic equations, non-holonomic rolling-disk contact constraints, and modular torque-transfer invariants.
+\end{abstract}
+
+\tableofcontents
+\newpage
+
+\section{Provenance \& Intellectual Property Attestation}\label{sec:provenance}
+
+\subsection{Cryptographic Git Provenance Record (August 22, 2026 CDT)}
+
+The mechanical architecture of the \textbf{Modular Robotic Excitation Arms} was formally recorded in the author's cryptographic Git repository \texttt{BenFrohman/symplectohydronamics} on \textbf{Saturday, August 22, 2026 at 12:49:03 PM CDT (UTC-5 / \texttt{17:49:03 UTC})}:
+\begin{itemize}[nosep]
+  \item \textbf{Origin Repository:} \texttt{BenFrohman/symplectohydronamics} (Private Archive)
+  \item \textbf{Origin Commit SHA-1:} \texttt{8f7db79b5786f3a59a0696a48a675f8a1fe410ca}
+  \item \textbf{Parent Commit SHA-1:} \texttt{ec00857704f37ae4239118e777247237101e6bc8} (\texttt{2026-08-22 11:38:56 CDT})
+  \item \textbf{Author \& Committer:} \texttt{Benjamin Frohman <frohmanbenjamin@gmail.com>}
+  \item \textbf{Recorded Engineering Dossier Entry (\texttt{index.html} \& \texttt{scripts/build\_resume.py}):}
+  \begin{quote}
+  \emph{``\textbf{Modular robotic excitation arms} --- Mechanical design studies drafted with Grok. Modular rotating ball-joint arms driving rolling excitation disks --- a kinematic architecture for distributed mechanical excitation. Design studies; hardware roadmap on request.''}
+  \end{quote}
+\end{itemize}
+
+\begin{remark}[Distinction Between Origin Creation Timestamps and Consumer Chat Sidebar Dates]
+Timestamps shown in the consumer Grok sidebar (\texttt{Sep 1--11, 2026}) record the \textbf{last time a chat thread was opened and typed in}, not the initial creation date of the thread. The mechanical design studies for the modular rotating ball-joint arms and roller-ball gear couplings predate or coincide with the verified August 22, 2026 (\texttt{12:49:03 PM CDT}) Git commit \texttt{8f7db79b5786f3a59a0696a48a675f8a1fe410ca}.
+\end{remark}
+
+\section{Mechanical Problem Statement \& Design Objectives}\label{sec:problem}
+
+Delivering controlled, spatially distributed mechanical excitation across curved, compliant, or fluid-coupled boundaries requires an actuator chain that simultaneously achieves:
+\begin{enumerate}[nosep]
+  \item \textbf{Multi-Axis Angular Articulation Without Wrist Singularities:} Conventional orthogonal revolute (pitch-yaw-roll) wrists exhibit gimbal lock and high structural mass at distal nodes.
+  \item \textbf{Continuous Torque Transmission Across Articulated Joints:} Routing drive motors to every distal link inflates rotational inertia; conversely, conventional universal (Cardan) joints introduce non-uniform angular velocity ripple ($\omega_{\text{out}}/\omega_{\text{in}}$ oscillation) at high deflection angles $\beta$.
+  \item \textbf{Low-Dissipation Rolling Contact Excitation:} Sliding or reciprocating impactors waste energy in Coulomb friction and wear rapidly, whereas \emph{rolling excitation disks} with programmable preload and eccentric/harmonic modulation inject continuous normal and tangential wave excitation into the target medium.
+\end{enumerate}
+
+\section{Kinematic Architecture of the Modular Roller-Ball Joint \& Geared Arm}\label{sec:kinematics}
+
+\subsection{Module Composition on $\left(\mathrm{SO}(3) \times S^1\right)^N$}
+
+Each module $i \in \{1,\dots,N\}$ of length $L_i$ comprises:
+\begin{enumerate}[nosep]
+  \item \textbf{Spherical Roller-Ball Joint Housing ($\mathcal{J}_i \in \mathrm{SO}(3)$):} A precision spherical socket containing a preloaded array of rolling bearing balls and bevel/crown gear-ball transfer elements that permit smooth pan-tilt-roll orientation $R_i \in \mathrm{SO}(3)$ within a cone half-angle $\beta_i \in [0, \beta_{\max}]$.
+  \item \textbf{Through-Joint Concentric Geared Drive Train ($\theta_i \in S^1$):} An internal coaxial drive shaft coupled through constant-velocity spherical gear/roller-ball engagement so that rotational phase $\dot{\theta}_i$ is transmitted across joint $\mathcal{J}_i$ with constant gear ratio $\eta_i = r_{i,\text{in}}/r_{i,\text{out}}$ independent of the articulation matrix $R_i$.
+  \item \textbf{Distal Rolling Excitation Disk ($\mathcal{D}_k$):} A terminal wheel/disk of radius $a_k$ and rim profile $\rho_k(\phi)$ (smooth circular, lobed harmonic $a_k(1 + \varepsilon_k \cos(m_k \phi))$, or textured elastohydrodynamic profile) driven at angular speed $\Omega_k = \left(\prod_{j=1}^k \eta_j\right) \omega_{\text{drive}}$.
+\end{enumerate}
+
+\begin{table}[htbp]
+\centering
+\caption{Sub-Assemblies of the Modular Rotating Ball-Joint Excitation Arm Architecture.}
+\label{tab:modules}
+\renewcommand{\arraystretch}{1.25}
+\footnotesize
+\begin{tabular}{@{}p{3.2cm}p{4.3cm}p{4.3cm}p{3.0cm}@{}}
+\toprule
+\textbf{Sub-Assembly} & \textbf{Kinematic Degrees of Freedom} & \textbf{Mechanical Transmission Mechanism} & \textbf{Primary Engineering Advantage} \\
+\midrule
+\textbf{1. Spherical Roller-Ball Joint ($\mathcal{J}_i$)} & $R_i \in \mathrm{SO}(3)$ (cone tilt $\beta_i$, azimuth $\alpha_i$, axial twist $\gamma_i$) & Preloaded recirculating/caged roller balls in spherical raceways. & Zero stick-slip friction; isotropic bending stiffness. \\
+\textbf{2. Spherical Gear-Ball Coupling ($\mathcal{G}_i$)} & Coaxial phase $\theta_i \in S^1$ decoupled from $R_i$ & Homokinetic roller-ball / spherical bevel gear mesh at joint center $O_i$. & Eliminates Cardan velocity ripple across articulated angles. \\
+\textbf{3. Modular Link Cartridge ($\mathcal{L}_i$)} & Twist-lock mechanical \& shaft interface & Quick-connect spline + concentric preload collar. & Field-reconfigurable arm length $N$ and branching trees. \\
+\textbf{4. Rolling Excitation Disk ($\mathcal{D}_k$)} & Disk spin $\phi_k \in S^1$ + normal preload $F_{n,k}$ & Bevel/planetary reduction from distal shaft $\theta_N$ to disk axle. & Continuous rolling wave excitation without sliding wear. \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Forward Kinematics and Non-Holonomic Rolling Excitation Equations}
+
+Let $T_0 \in \mathrm{SE}(3)$ denote the base mount frame. For an $N$-module arm with joint rotations $R_i \in \mathrm{SO}(3)$ and module axial vectors $\mathbf{d}_i = (0, 0, L_i)^\top$, the homogeneous transformation to the $N$-th distal carrier frame is given by the product of exponentials on $\mathrm{SE}(3)$:
+\[
+  T_N(R_1,\dots,R_N) \;=\; T_0 \prod_{i=1}^N \begin{pmatrix} R_i & R_i \mathbf{d}_i \\ \mathbf{0}^\top & 1 \end{pmatrix},
+  \qquad
+  \mathbf{p}_N \;=\; \mathbf{p}_0 + \sum_{i=1}^N \left(\prod_{j=1}^i R_j\right) \mathbf{d}_i.
+\]
+
+At the terminal contact point $\mathbf{c}_k \in \mathcal{M}$ where the $k$-th rolling excitation disk of radius $a_k(\phi_k)$ engages a target surface $\mathcal{M}$ with unit normal $\mathbf{n}$ and tangent frame $(\mathbf{t}_1, \mathbf{t}_2)$, pure rolling without slip enforces the non-holonomic kinematic constraint:
+\[
+  \dot{\mathbf{c}}_k \cdot \mathbf{t}_1 \;=\; a_k(\phi_k)\,\dot{\phi}_k,
+  \qquad
+  \dot{\mathbf{c}}_k \cdot \mathbf{t}_2 \;=\; 0,
+\]
+while an $m_k$-lobed harmonic rim profile $a_k(\phi_k) = a_{k,0}\bigl(1 + \varepsilon_k \cos(m_k \phi_k)\bigr)$ generates a localized travelling normal displacement and force excitation at frequency
+\[
+  f_{\text{exc},k} \;=\; \frac{m_k\,\Omega_k}{2\pi} \;=\; \frac{m_k}{2\pi} \left(\prod_{j=1}^N \eta_j\right) \omega_{\text{drive}}.
+\]
+By coordinating the phases $\{\phi_k(t)\}_{k=1}^M$ across an array of $M$ modular arms, the system synthesizes programmable standing or travelling mechanical and symplectohydrodynamic boundary waves across the target substrate.
+
+\section{Commercial Licensing, Hardware Roadmap, \& NDA Access}\label{sec:licensing}
+
+\textbf{All Rights Reserved.} This document is published as a defensive prior-art specification establishing conception, kinematic equations, and mechanical architecture priority as of August 22, 2026 (\texttt{12:49:03 PM CDT}). Detailed CAD assemblies, gear-tooth and roller-ball raceway tolerances, prototype BOMs, and actuator control firmware remain strictly proprietary and confidential trade secrets of \textbf{Benjamin Stanley Frohman}.
+
+\medskip
+\noindent\textbf{Commercial Partnerships, Hardware Licensing, \& NDA Requests:}
+\begin{itemize}[nosep]
+  \item \textbf{Rights Holder \& Principal Inventor:} Benjamin Stanley Frohman
+  \item \textbf{ORCID:} \href{https://orcid.org/0009-0006-7068-3718}{\texttt{0009-0006-7068-3718}}
+  \item \textbf{Email:} \href{mailto:frohmanbenjamin@gmail.com}{\texttt{frohmanbenjamin@gmail.com}}
+  \item \textbf{GitHub:} \href{https://github.com/BenFrohman}{\texttt{https://github.com/BenFrohman}}
+  \item \textbf{Additional Contact Handle / Entity:} \href{https://x.com/Investor0x}{\texttt{@Investor0x}} / Bit21
+\end{itemize}
+
+\begin{thebibliography}{9}
+
+\bibitem{frohman2026symplecto}
+Benjamin Stanley Frohman,
+\emph{Symplectohydrodynamics Dossier \& Modular Robotic Excitation Arms Record},
+Private Git Repository \texttt{BenFrohman/symplectohydronamics}, Commit \texttt{8f7db79b5786f3a59a0696a48a675f8a1fe410ca}, August 22, 2026 (\texttt{12:49:03 PM CDT}).
+
+\bibitem{frohman2026tether}
+Benjamin Stanley Frohman,
+\emph{The Frohmanian Symplectic Tether Companion Archive: June 1, 2026 Hydrodynamic Manuscript, Frohmanian Curve Monograph, Neural Scaling Laws, and Triple Regularization Framework},
+Zenodo, 2026, DOI: \href{https://doi.org/10.5281/zenodo.23629499}{\texttt{10.5281/zenodo.23629499}}.
+
+\end{thebibliography}
+
+\end{document}

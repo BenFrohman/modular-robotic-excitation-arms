@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.0.0",
+  "work_title": "Modular Rotating Ball-Joint Robotic Excitation Arms Driving Rolling Excitation Disks: Kinematic Architecture and Mechanical Design Study for Distributed Mechanical Excitation",
+  "repository": "https://github.com/BenFrohman/modular-robotic-excitation-arms",
+  "visibility": "private",
+  "zenodo_record_id": 23631672,
+  "zenodo_doi": "10.5281/zenodo.23631672",
+  "zenodo_file_access": "restricted",
+  "author": {
+    "name": "Benjamin Stanley Frohman",
+    "orcid": "0009-0006-7068-3718",
+    "email": "frohmanbenjamin@gmail.com"
+  },
+  "license": "Proprietary \u2014 All Rights Reserved (Commercial License / NDA Required)",
+  "provenance": {
+    "first_recorded_git_commit_cdt": "2026-08-22T12:49:03-05:00",
+    "first_recorded_git_commit_utc": "2026-08-22T17:49:03Z",
+    "origin_repository": "BenFrohman/symplectohydronamics",
+    "origin_commit_sha": "8f7db79b5786f3a59a0696a48a675f8a1fe410ca",
+    "origin_parent_commit_sha": "ec00857704f37ae4239118e777247237101e6bc8",
+    "grok_sidebar_timestamp_note": "Dates shown in the consumer Grok sidebar (Sep 1-11, 2026) represent last-opened / last-typed-in interaction timestamps, not initial creation timestamps."
+  },
+  "merkle_root_sha256": "d714cc7567e2254e8c5d5a4b870c28f208a12b043c2daa3bf49caf61483b25c5",
+  "files": {
+    ".zenodo.json": {
+      "sha256": "95437eba9b2781072788fe0f66be81cc49788d839949fc97f230f9c91b70121f",
+      "bytes": 1065
+    },
+    "CITATION.cff": {
+      "sha256": "4492c70a8e53ab4165b4ee486fc3acda3d83bf065378197dff70e1baa230a762",
+      "bytes": 983
+    },
+    "COMMERCIAL_LICENSING.md": {
+      "sha256": "8a73706f7fa5b0f123e1a4c3ef2c048ed8d87b2c46e4ff9f8e2cd1272f91a739",
+      "bytes": 2113
+    },
+    "LICENSE": {
+      "sha256": "33ec87f99bd5576ba402942ec696a47c2a89238e3207ec0d53186474a526b359",
+      "bytes": 1952
+    },
+    "Modular_Robotic_Excitation_Arms_Roller_Ball_Joint_Kinematics_2026.pdf": {
+      "sha256": "946ea13d7e9e6860fe72f53b54b8c4f360ad59b92eaec8939680feb6399dab6e",
+      "bytes": 91564
+    },
+    "NOTICE": {
+      "sha256": "9fe7fbbf0eca939b9e1bbe40435b505786e1c5b6c5f7aaa14b043c267f497f13",
+      "bytes": 831
+    },
+    "README.md": {
+      "sha256": "a955e6d9d25496c41849c772b4d7313dc472fcb62366bbd882d2bb967a154bd8",
+      "bytes": 5212
+    },
+    "paper/Modular_Robotic_Excitation_Arms_Roller_Ball_Joint_Kinematics_2026.tex": {
+      "sha256": "d4936f244d1eb46fa379327bc804035e00d1f8d3c4b6ce4a82ee514721dd9cde",
+      "bytes": 12958
+    }
+  }
+}

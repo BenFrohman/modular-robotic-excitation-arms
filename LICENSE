@@ -1,0 +1,21 @@
+PROPRIETARY COMMERCIAL LICENSE — ALL RIGHTS RESERVED
+
+Copyright (c) 2026 Benjamin Stanley Frohman
+ORCID: https://orcid.org/0009-0006-7068-3718
+Contact: frohmanbenjamin@gmail.com
+Permanent Zenodo Prior-Art DOI: https://doi.org/10.5281/zenodo.23631672
+First Recorded Git Provenance: 2026-08-22T12:49:03-05:00 (America/Chicago, CDT) in BenFrohman/symplectohydronamics commit 8f7db79b5786f3a59a0696a48a675f8a1fe410ca
+
+ALL RIGHTS RESERVED.
+
+1. PROPRIETARY OWNERSHIP & TRADE SECRET PROTECTION
+This repository (`BenFrohman/modular-robotic-excitation-arms`), including all architectural specifications, source code, schematics, CAD/kinematic models, threat models, verification harnesses, and documentation (collectively, the "Proprietary Work"), is the exclusive proprietary intellectual property and confidential trade secret of Benjamin Stanley Frohman.
+
+2. DEFENSIVE PRIOR ART & RESTRICTED ACCESS
+The accompanying defensive prior-art specification (`Modular_Robotic_Excitation_Arms_Roller_Ball_Joint_Kinematics_2026.pdf`, Zenodo DOI: `10.5281/zenodo.23631672`, `access.files = "restricted"`) is registered for academic/legal priority and provenance attestation only. Registration of the DataCite DOI does NOT grant any public, open-source, or implied license to copy, implement, manufacture, distribute, sublicense, or create derivative works from the Proprietary Work.
+
+3. COMMERCIAL LICENSING & NDA REQUIREMENT
+No person, organization, laboratory, or autonomous system may access, use, reproduce, deploy, or commercialize any portion of this Proprietary Work without a prior written Non-Disclosure Agreement (NDA) or Commercial License Agreement executed by Benjamin Stanley Frohman (`frohmanbenjamin@gmail.com`).
+
+4. DISCLAIMER OF WARRANTY
+THE PROPRIETARY WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT.

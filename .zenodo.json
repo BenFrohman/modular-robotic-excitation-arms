@@ -1,0 +1,25 @@
+{
+  "title": "Modular Rotating Ball-Joint Robotic Excitation Arms Driving Rolling Excitation Disks: Kinematic Architecture and Mechanical Design Study for Distributed Mechanical Excitation",
+  "upload_type": "publication",
+  "publication_type": "technicalnote",
+  "publication_date": "2026-08-22",
+  "version": "1.0.0",
+  "access_right": "restricted",
+  "creators": [
+    {
+      "name": "Frohman, Benjamin Stanley",
+      "orcid": "0009-0006-7068-3718"
+    }
+  ],
+  "keywords": [
+    "Modular Robotic Excitation Arms",
+    "Roller-Ball Joints",
+    "Spherical Ball-Joint Kinematics",
+    "Rolling Excitation Disks",
+    "Distributed Mechanical Excitation",
+    "Robotic Arm Gears",
+    "Symplectohydrodynamics",
+    "Defensive Prior Art"
+  ],
+  "notes": "Verified First Git Provenance: Saturday, August 22, 2026 at 12:49:03 PM CDT (UTC-5) in BenFrohman/symplectohydronamics commit 8f7db79b5786f3a59a0696a48a675f8a1fe410ca. Copyright (c) 2026 Benjamin Stanley Frohman. All Rights Reserved \u2014 Proprietary and Confidential (NDA / Commercial License Required)."
+}
