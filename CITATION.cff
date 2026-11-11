@@ -12,7 +12,7 @@ date-released: "2026-08-22"
 doi: "10.5281/zenodo.23631672"
 url: "https://doi.org/10.5281/zenodo.23631672"
 repository-code: "https://github.com/BenFrohman/modular-robotic-excitation-arms"
-license: "Proprietary"
+license-url: "https://github.com/BenFrohman/modular-robotic-excitation-arms/blob/main/LICENSE"
 keywords:
   - "Modular Robotic Excitation Arms"
   - "Roller-Ball Joints"
