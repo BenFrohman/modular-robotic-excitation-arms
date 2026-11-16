@@ -24,4 +24,4 @@
 - **Principal Rights Holder:** Benjamin Stanley Frohman
 - **Email:** `frohmanbenjamin@gmail.com`
 - **ORCID:** [`0009-0006-7068-3718`](https://orcid.org/0009-0006-7068-3718)
-- **Additional Contact Handle / Entity:** `@Investor0x` / Bit21
+- **Additional Contact Handle / Entity:** `@Frohmanian` / Bit21
